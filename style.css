@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hiragino Sans", "メイリオ", Meiryo, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #ffb6c1;
+  color: #333;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1,
+header h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 300px;
+  max-width: 35%;
+  background-color: #7fffd4;
+  padding: 40px 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.sidebar a {
+  color: #0000ff;
+  text-decoration: underline;
+}
+
+.sidebar a:hover {
+  color: #000080;
+}
+
+main {
+  flex: 1;
+  background-color: #fffacd;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background-color: #fffacd;
+}
+
+table th,
+table td {
+  padding: 15px 20px;
+  text-align: left;
+  border: 3px solid #000;
+}
+
+table th {
+  background-color: #fffacd;
+  font-weight: bold;
+  width: 200px;
+  font-size: 18px;
+}
+
+table td {
+  background-color: #fffacd;
+  font-size: 16px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="submit"],
+input[type="button"] {
+  background-color: #fff;
+  color: #000;
+  padding: 10px 40px;
+  border: 2px solid #000;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px 5px;
+}
+
+input[type="submit"]:hover,
+input[type="button"]:hover {
+  background-color: #f0f0f0;
+}
+
+footer {
+  background-color: #d3d3d3;
+  color: #000;
+  text-align: center;
+  padding: 30px;
+}
+
+footer button {
+  background-color: #fff;
+  color: #000;
+  border: 2px solid #000;
+  padding: 10px 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+footer button:hover {
+  background-color: #f0f0f0;
+}
+
+p {
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+a {
+  color: #0000ff;
+  text-decoration: underline;
+}
+
+a:hover {
+  text-decoration: underline;
+}
